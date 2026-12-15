@@ -12,6 +12,8 @@ import os
 
 # Each line is one production stage, assembled from readable fragments
 # so the keys, sheet, shot, sound, finish, and QC stages stay auditable.
+# Stage order is deliberate: keys first, picture second, sound locked
+# before animation, finish last, QC as the reject gate on every take.
 LINES = [
     (
         'TWO KEYS,verbatim,never reword.KEY1:'
